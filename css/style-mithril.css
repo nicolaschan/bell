@@ -350,6 +350,50 @@ input.subscribe-name {
     margin-bottom: 0.3em;
 }
 
+.schedule-transfer {
+    max-width: 32em;
+    margin: 1em auto;
+    padding: 1em;
+    text-align: center;
+}
+
+.schedule-transfer[open] {
+    background-color: #f5f5f5;
+}
+
+.schedule-transfer summary {
+    color: #444;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.schedule-transfer textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 1em 0;
+    padding: 0.5em;
+    border: 1px solid #aaa;
+    -webkit-user-select: text;
+    user-select: text;
+}
+
+.schedule-transfer button {
+    margin: 0 0.4em;
+    padding: 0.5em 1em;
+    border: 1px solid #aaa;
+    background-color: white;
+    font: inherit;
+}
+
+.schedule-transfer button:enabled {
+    cursor: pointer;
+}
+
+.schedule-transfer button:enabled:hover {
+    border-color: darkturquoise;
+}
+
 ul.class-list {
     padding: 0;
 }
@@ -361,6 +405,12 @@ ul.class-list li {
     padding: 0.3em;
     border: 1px solid #ddd;
     font-weight: 700;
+}
+
+@media (max-width: 40em) {
+    ul.class-list li {
+        margin: 0.2em 1em;
+    }
 }
 
 table.sections tbody tr td {
