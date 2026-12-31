@@ -1,5 +1,6 @@
 const m = require('mithril')
 const sourceManager = require('../SourceManager').default
+const ScheduleTransfer = require('./ScheduleTransfer')
 
 var displayTimeArray = function (time) {
   var [hour, min] = time
@@ -37,6 +38,7 @@ const Classes = {
       m('.add-link', m('a.add[href=/enter]', {
         oncreate: m.route.link
       }, '+ Add Class')),
+      m(ScheduleTransfer, { cookieManager: vnode.attrs.cookieManager }),
       m('ul.class-list#class-list', Object.keys(
         vnode.attrs.cookieManager.get('courses', {})).map(id => m('li', [
         m('a.course-link', {
